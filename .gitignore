@@ -1,0 +1,30 @@
+# Codex safety folders
+ai_work/
+ai_output/
+original_backup/
+_old/
+
+# Local/private reference materials
+資料/
+
+# Codex internal folders
+.agents/
+.codex/
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+git_setup_log.txt
+
+# Secrets and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+.env.*
+*password*
+*secret*
+*token*
+*api_key*
